@@ -99,6 +99,9 @@
     if (r) r.checked = true;
   }
   if (qType === "storm") { pick("serviceNeeded", "storm-hail-damage"); }
+  else if (qType === "metal") { pick("serviceNeeded", "metal-roof"); pick("roofType", "metal"); }
+  else if (qType === "emergency") { pick("serviceNeeded", "emergency-tarping"); pick("timeline", "emergency-leak"); }
+  else if (qType === "siding") { pick("serviceNeeded", "siding-gutters"); }
   else if (qType) { pick("propertyType", qType); }
   if (form.elements.landingRegion) form.elements.landingRegion.value = (qs.get("region") || "").toLowerCase().replace(/[^a-z-]/g, "");
 

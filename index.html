@@ -97,6 +97,33 @@
                 "@type": "Service",
                 "name": "Commercial roofing quotes"
               }
+            },
+            {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Metal roofing quotes"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Emergency roof tarping"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Siding and gutter quotes"
+              }
             }
           ]
         }
@@ -255,6 +282,9 @@
               <a href="index.html?type=residential#quote">Home roof</a>
               <a href="index.html?type=storm#quote">Storm or hail damage</a>
               <a href="commercial-roofing-quotes.html">Commercial building</a>
+              <a href="metal-roofing.html">Metal roof</a>
+              <a href="emergency-roof-tarping.html">Emergency leak / tarping</a>
+              <a href="siding-and-gutters.html">Siding &amp; gutters</a>
             </div>
           </div>
           <p class="hero-fine">The specialist is an independent business. Check licensing, registration, and insurance before you sign anything.</p>
@@ -302,6 +332,9 @@
                   <div class="choice"><input type="radio" name="serviceNeeded" id="svc-storm" value="storm-hail-damage"><label for="svc-storm"><strong>Storm or hail damage</strong><small>Wind, hail, or fallen limbs</small></label></div>
                   <div class="choice"><input type="radio" name="serviceNeeded" id="svc-repair" value="roof-repair"><label for="svc-repair"><strong>Roof repair</strong><small>A leak or a damaged area</small></label></div>
                   <div class="choice"><input type="radio" name="serviceNeeded" id="svc-inspect" value="roof-inspection"><label for="svc-inspect"><strong>Free roof inspection</strong><small>Not sure what is wrong</small></label></div>
+                  <div class="choice"><input type="radio" name="serviceNeeded" id="svc-metal" value="metal-roof"><label for="svc-metal"><strong>Metal roof</strong><small>Standing seam or exposed fastener</small></label></div>
+                  <div class="choice"><input type="radio" name="serviceNeeded" id="svc-tarp" value="emergency-tarping"><label for="svc-tarp"><strong>Emergency leak / tarping</strong><small>Water coming in now</small></label></div>
+                  <div class="choice"><input type="radio" name="serviceNeeded" id="svc-siding" value="siding-gutters"><label for="svc-siding"><strong>Siding &amp; gutters</strong><small>Siding, gutters, fascia, soffit</small></label></div>
                 </div>
                 <div class="form-nav">
                   <span></span>
@@ -418,6 +451,20 @@
       </div>
     </section>
 
+    <aside class="emergency-strip" aria-label="Emergency roof help">
+      <div class="wrap emergency-inner">
+        <p class="emergency-badge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 24-Hour</p>
+        <div class="emergency-text">
+          <strong>24-Hour Emergency Tarping &amp; Storm Leak Response</strong>
+          <span>Water coming in? Get the roof protected, then request an inspection and repair estimate.</span>
+        </div>
+        <div class="emergency-actions">
+          <a class="btn btn-light" href="index.html?type=emergency#quote">Get emergency help</a>
+          <a class="emergency-link" href="emergency-roof-tarping.html">How tarping works</a>
+        </div>
+      </div>
+    </aside>
+
     <div class="trust-bar">
       <div class="wrap">
         <ul class="trust-bar-list">
@@ -438,45 +485,59 @@
       </div>
     </section>
 
-    <section id="how">
+    <section id="how" class="process">
       <div class="wrap">
         <div class="section-intro center">
           <p class="kicker">How it works</p>
-          <h2>One request, a free quote from a local roofing specialist.</h2>
-          <p>This is a single starting point: tell us about your roof once, and you stay in charge of the decision.</p>
+          <h2>From free quote to finished roof in four steps.</h2>
+          <p>Tell us about your roof once, and a local roofing specialist serving your area takes it from there.</p>
         </div>
-        <div class="steps">
-          <article class="step-card"><span class="num">01</span><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M8.5 12h7M8.5 16h4"/></svg></div><h3>Describe the job</h3><p>Choose replacement, storm damage, repair, or inspection, and tell us your roof’s age and where the property is.</p></article>
-          <article class="step-card"><span class="num">02</span><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h5l2-5 3 10 2-5h4"/></svg></div><h3>We connect you with a local roofing specialist</h3><p>Your request goes to a local roofing specialist serving your area.</p></article>
-          <article class="step-card"><span class="num">03</span><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><h3>Review and decide</h3><p>The local roofing specialist follows up to set up a free inspection or give an estimate. Get it in writing, and say no to anything that does not fit.</p></article>
+        <ol class="steps steps-4">
+          <li class="step-card"><span class="num">01</span><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M8.5 12h7M8.5 16h4"/></svg></div><h3>Request Your Free Quote</h3><p>Fill out the short form: replacement, repair, storm damage, metal roof, emergency tarping, or siding and gutters.</p></li>
+          <li class="step-card"><span class="num">02</span><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h5l2-5 3 10 2-5h4"/></svg></div><h3>Free Roof Inspection</h3><p>A local roofing specialist serving your area follows up to schedule a free inspection of the roof and the damage.</p></li>
+          <li class="step-card"><span class="num">03</span><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><h3>Written Custom Estimate</h3><p>You get a written estimate for your roof. Review it, ask questions, and decide with no obligation.</p></li>
+          <li class="step-card"><span class="num">04</span><div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></div><h3>Clean Installation &amp; Walkthrough</h3><p>If you hire them, the crew completes the work and walks the finished job with you.</p></li>
+        </ol>
+        <div class="value-callouts">
+          <div class="value-item"><span class="tb-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 7.8-7 9.5-4-1.7-7-5.1-7-9.5V6z"/><path d="M9 12l2.2 2.2L15 10.5"/></svg></span><div><strong>Clean Job Sites</strong><p>Ask your contractor how they protect landscaping, driveways, and siding during the job.</p></div></div>
+          <div class="value-item"><span class="tb-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg></span><div><strong>No Nails Left Behind</strong><p>Ask how the crew checks the yard and driveway for nails with a magnetic sweep.</p></div></div>
+          <div class="value-item"><span class="tb-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.5a3 3 0 0 1 0 5.8M18 14.3c1.8.8 3 2.6 3 4.7"/></svg></span><div><strong>A Local Roofing Specialist</strong><p>Your request goes to a local roofing specialist serving your area. It is free, with no obligation.</p></div></div>
         </div>
       </div>
     </section>
 
-    <section class="alt" id="services">
+    <section class="alt services-dark" id="services">
       <div class="wrap">
         <div class="section-intro">
-          <p class="kicker">What we can connect you with</p>
-          <h2>Four common reasons homeowners request a roofer.</h2>
-          <p>These descriptions are general. A contractor’s inspection is what tells you what your roof actually needs.</p>
+          <p class="kicker">Our services</p>
+          <h2>Roofing and exterior help for every job.</h2>
+          <p>Pick the service that fits, then request a free quote from a local roofing specialist serving your area.</p>
         </div>
-        <div class="cards four">
-          <article class="cover-card">
-            <div class="photo"><img src="assets/img/shingle-install.webp" alt="Roofer installing asphalt shingles over underlayment" width="900" height="600" loading="lazy" decoding="async"></div>
-            <div class="body"><span class="tag">Replacement</span><h3>Roof replacement</h3><p>Tear-off and a new roof, usually when the roof is near the end of its life or damage is widespread. See what drives the price in our <a href="guides/roof-replacement-cost-factors.html">cost factors guide</a>.</p><a class="card-cta" href="#quote">Request replacement quotes</a></div>
-          </article>
-          <article class="cover-card">
-            <div class="photo"><img src="assets/img/storm-sky.webp" alt="Dark storm clouds gathering over open countryside" width="900" height="600" loading="lazy" decoding="async"></div>
-            <div class="body"><span class="tag">Storm &amp; hail</span><h3>Storm and hail damage</h3><p>Missing shingles, bruised or cracked shingles, and fallen limbs. Learn the <a href="guides/signs-of-hail-and-storm-damage.html">signs of storm damage</a>.</p><a class="card-cta" href="#quote">Request storm damage help</a></div>
-          </article>
-          <article class="cover-card">
-            <div class="photo"><img src="assets/img/weathered-roof.webp" alt="Weathered roof with missing roofing material and exposed boards" width="900" height="600" loading="lazy" decoding="async"></div>
-            <div class="body"><span class="tag">Repair</span><h3>Roof repair</h3><p>A leak, failed flashing, or a damaged section. Not sure whether to patch or replace? Read <a href="guides/repair-vs-replace-roof.html">repair vs. replace</a>.</p><a class="card-cta" href="#quote">Request repair quotes</a></div>
-          </article>
-          <article class="cover-card">
-            <div class="photo"><img src="assets/img/neighborhood-home.webp" alt="Two-story house with a gabled shingle roof beside a driveway" width="900" height="600" loading="lazy" decoding="async"></div>
-            <div class="body"><span class="tag">Inspection</span><h3>Free roof inspection</h3><p>A second opinion after a storm, before you buy or sell, or when you simply do not know the roof’s condition.</p><a class="card-cta" href="#quote">Request an inspection</a></div>
-          </article>
+        <div class="svc-grid">
+          <a class="svc-card" href="guides/roof-replacement-cost-factors.html">
+            <img src="assets/img/shingle-install.webp" alt="Roofer installing asphalt shingles over underlayment" width="900" height="600" loading="lazy" decoding="async">
+            <span class="svc-body"><span class="svc-tag">Replacement</span><span class="svc-title">Roof Replacement</span><span class="svc-text">Tear-off and a new roof when the old one is worn out or widely damaged.</span><span class="svc-cta">Learn about replacement &rarr;</span></span>
+          </a>
+          <a class="svc-card" href="storm-hail-damage-inspection.html">
+            <img src="assets/img/storm-sky.webp" alt="Dark storm clouds gathering over open countryside" width="900" height="600" loading="lazy" decoding="async">
+            <span class="svc-body"><span class="svc-tag">Storm &amp; hail</span><span class="svc-title">Storm Damage Inspection</span><span class="svc-text">Missing, lifted, or bruised shingles and fallen limbs. Know what to photograph.</span><span class="svc-cta">Storm damage help &rarr;</span></span>
+          </a>
+          <a class="svc-card" href="commercial-roofing-quotes.html">
+            <img src="assets/img/hero-roofers.webp" alt="Roofer working on a pitched roof under a cloudy sky" width="900" height="600" loading="lazy" decoding="async">
+            <span class="svc-body"><span class="svc-tag">Commercial</span><span class="svc-title">Commercial Roofing</span><span class="svc-text">Flat, TPO, EPDM, and metal roofs for businesses, churches, HOAs, and farms.</span><span class="svc-cta">Commercial quotes &rarr;</span></span>
+          </a>
+          <a class="svc-card" href="metal-roofing.html">
+            <img src="assets/img/metal-roof.webp" alt="Standing seam metal roof panels" width="900" height="600" loading="lazy" decoding="async">
+            <span class="svc-body"><span class="svc-tag">Metal</span><span class="svc-title">Metal Roofing</span><span class="svc-text">Standing seam and exposed-fastener metal roofs for homes, barns, and businesses.</span><span class="svc-cta">Metal roof quotes &rarr;</span></span>
+          </a>
+          <a class="svc-card" href="emergency-roof-tarping.html">
+            <img src="assets/img/weathered-roof.webp" alt="Weathered roof with missing roofing material and exposed boards" width="900" height="600" loading="lazy" decoding="async">
+            <span class="svc-body"><span class="svc-tag">Emergency</span><span class="svc-title">24-Hour Emergency Tarping</span><span class="svc-text">Active leaks and storm damage: protect the home fast, then plan the repair.</span><span class="svc-cta">Emergency leak help &rarr;</span></span>
+          </a>
+          <a class="svc-card" href="siding-and-gutters.html">
+            <img src="assets/img/neighborhood-home.webp" alt="Two-story house with siding and a gabled shingle roof beside a driveway" width="900" height="600" loading="lazy" decoding="async">
+            <span class="svc-body"><span class="svc-tag">Exterior</span><span class="svc-title">Siding &amp; Gutters</span><span class="svc-text">Siding replacement, seamless gutters, downspouts, fascia, and soffit.</span><span class="svc-cta">Exterior quotes &rarr;</span></span>
+          </a>
         </div>
       </div>
     </section>
@@ -600,10 +661,18 @@
                 <li><a href="ohio/dresden.html">Dresden</a></li>
                 <li><a href="ohio/new-concord.html">New Concord</a></li>
                 <li><a href="ohio/pataskala.html">Pataskala</a></li>
+                <li><a href="ohio/blacklick.html">Blacklick</a></li>
+                <li><a href="ohio/gahanna.html">Gahanna</a></li>
+                <li><a href="ohio/reynoldsburg.html">Reynoldsburg</a></li>
+                <li><a href="ohio/pickerington.html">Pickerington</a></li>
+                <li><a href="ohio/new-albany.html">New Albany</a></li>
         </ul>
         <div class="guide-grid">
           <a class="guide-card" href="commercial-roofing-quotes.html"><h3>Commercial roofing quotes</h3><p>Flat, TPO, EPDM, and metal roofs for property managers, HOAs, churches, warehouses, and farms.</p><span class="card-cta">Commercial quotes</span></a>
           <a class="guide-card" href="storm-hail-damage-inspection.html"><h3>Storm and hail damage inspection</h3><p>What to do in the first 24 hours, how Ohio claims work, and how to avoid storm chasers.</p><span class="card-cta">Storm damage help</span></a>
+          <a class="guide-card" href="metal-roofing.html"><h3>Metal roofing</h3><p>Standing seam and exposed-fastener metal roofs for homes, barndominiums, pole barns, and businesses.</p><span class="card-cta">Metal roof quotes</span></a>
+          <a class="guide-card" href="emergency-roof-tarping.html"><h3>Emergency roof tarping</h3><p>Active leak or storm damage? Get the roof protected and request an inspection and repair estimate.</p><span class="card-cta">Emergency leak help</span></a>
+          <a class="guide-card" href="siding-and-gutters.html"><h3>Siding and gutters</h3><p>Siding replacement, seamless gutters, downspouts, fascia, and soffit for full exterior protection.</p><span class="card-cta">Exterior quotes</span></a>
         </div>
       </div>
     </section>
@@ -711,6 +780,9 @@
             <li><a href="guides/">Roofing guides</a></li>
             <li><a href="storm-hail-damage-inspection.html">Storm &amp; hail damage</a></li>
             <li><a href="commercial-roofing-quotes.html">Commercial roofing</a></li>
+            <li><a href="metal-roofing.html">Metal roofing</a></li>
+            <li><a href="emergency-roof-tarping.html">Emergency roof tarping</a></li>
+            <li><a href="siding-and-gutters.html">Siding &amp; gutters</a></li>
             <li><a href="ohio/#nw-cities">Zanesville &amp; East-Central Ohio cities</a></li>
             <li><a href="about.html">About this service</a></li>
             <li><a href="index.html#quote">Get my free quote</a></li>
