@@ -59,7 +59,7 @@
       if (!val("firstName") || !val("lastName")) return "Please enter your first and last name.";
       if (!validPhone(val("phone"))) return "Please enter a valid 10-digit U.S. phone number.";
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("email"))) return "Please enter a valid email address.";
-      if (!form.elements.consent.checked) return "Please check the consent box if you want local roofers to contact you. It is required to submit this request.";
+      if (!form.elements.consent.checked) return "Please check the consent box if you want a local roofing specialist to contact you. It is required to submit this request.";
     }
     return "";
   }
